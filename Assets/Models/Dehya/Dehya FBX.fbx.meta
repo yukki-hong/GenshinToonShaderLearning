@@ -3,7 +3,92 @@ guid: 306791b731764c446ad90750efa99989
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Flashbang
+    second: {fileID: 2100000, guid: fdcc18a9283a5d24d8dbc828a1738446, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: HoYoverse - Dehya Face
+    second: {fileID: 2100000, guid: 289815800daf86a43b3c000b059b0c7b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: HoYoverse - Dehya Hair
+    second: {fileID: 2100000, guid: a2bf7645acd4649439a82e5d155bfbe1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: HoYoverse - Tactical Dehya Body
+    second: {fileID: 2100000, guid: 7d15bc48d8d946a4f98eb165b5bd66b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: HoYoverse - Tactical Dehya Gear
+    second: {fileID: 2100000, guid: 27b5c80294aa9a649ad526485a9c470d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: HoYoverse - Utas Primary
+    second: {fileID: 2100000, guid: d66eee94366c36a4b858a9a5252c8b6e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: HoYoverse - Utas Secondary
+    second: {fileID: 2100000, guid: 4f045a64acae3a54c9a7fb873d840c1f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: 17b6697e6a1ebb14daf0f70ac28bc692, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outline temp
+    second: {fileID: 2100000, guid: 4b6867a3f7498ef4d8f2d21aacea3aec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tactical Dehya - Body
+    second: {fileID: 2100000, guid: f9bafbfd75479a849ae7846ce58f0342, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dehya shield core
+    second: {fileID: 2100000, guid: 7895b2a24a4becb4abcf5c7355fc32e1, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Avatar_Lady_Claymore_Dehya_Tex_Face_Diffuse
+    second: {fileID: 2800000, guid: 6b6212e93b6bac747b4e0901e49109eb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Avatar_Lady_Claymore_Dehya_Tex_Hair_Diffuse
+    second: {fileID: 2800000, guid: e35cecb440f181949b131da0cff59d7b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Dehya_Tex_Body_Color
+    second: {fileID: 2800000, guid: 8d8e7c493e10b17429acaf108dcc07d7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Dehya_Tex_Gear_Color_
+    second: {fileID: 2800000, guid: b85effb806c40ab4a8377bee93758509, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Utas_primary_Shade
+    second: {fileID: 2800000, guid: 8589a429d8f6cc04f915ae7cd39a9e3f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Utas_secondary_Shade
+    second: {fileID: 2800000, guid: b739b0ae869706b46ac46948c90728f8, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
